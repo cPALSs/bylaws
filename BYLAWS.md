@@ -224,4 +224,4 @@ These bylaws may be amended by a two-thirds vote of the Board of Directors at a 
 
 The Board should periodically review these bylaws to ensure alignment with organizational growth, nonprofit best practices, and applicable laws.
 
-Adopted by the Board of Directors of Community Partners Advocate of Little Saigon Sacramento (cPALSs) on ______________________.
+Adopted by the Board of Directors of Community Partners Advocate of Little Saigon Sacramento (cPALSs) on November 3, 2026.
